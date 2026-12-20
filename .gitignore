@@ -28,3 +28,7 @@ dist-ssr
 api/.env
 .claude/settings.local.json
 /node_modules
+
+# SSH keys (never commit)
+/anes
+/anes.pub
